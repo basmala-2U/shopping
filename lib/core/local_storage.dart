@@ -78,7 +78,7 @@ class LocalStorage {
       cart[int.parse(key)] = value as int;
     });
 
-    // return final cart map
+    //return final cart map
     return cart;
   }
 }
